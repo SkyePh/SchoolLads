@@ -10,44 +10,31 @@ void OutdoorScene::load() {
     skybox.load("assets/textures/skybox");
 
     //building models
-    modelManager.load("shopfrontRed",
-        "assets/models/buildings/SM_HS_Shopfront_DoorRight_Red.glb");
-    modelManager.load("shopfrontGreen",
-        "assets/models/buildings/SM_HS_Shopfront_DoorRight_Green.glb");
-    modelManager.load("shopfrontBlack",
-        "assets/models/buildings/SM_HS_Shopfront_DoorRight_Black.glb");
-    modelManager.load("upperBrick",
-        "assets/models/buildings/SM_HS_Upper_Brick_2m.glb");
-    modelManager.load("house",
-        "assets/models/buildings/SM_TS_House_Front_Red_Brick.glb");
+    modelManager.load("shopfrontRed","assets/models/buildings/SM_HS_Shopfront_DoorRight_Red.glb");
+    modelManager.load("shopfrontGreen","assets/models/buildings/SM_HS_Shopfront_DoorRight_Green.glb");
+    modelManager.load("shopfrontBlack","assets/models/buildings/SM_HS_Shopfront_DoorRight_Black.glb");
+    modelManager.load("upperBrick","assets/models/buildings/SM_HS_Upper_Brick_2m.glb");
+    modelManager.load("house","assets/models/buildings/SM_TS_House_Front_Red_Brick.glb");
+
+    //building "interiors" so to speak
+    modelManager.load("chippyInterior","assets/models/interiors/SM_HS_ShopInterior_Chippy.glb");
 
     //street models
-    modelManager.load("road",
-        "assets/models/street/SM_STR_Road_2m.glb");
-    modelManager.load("pavement",
-        "assets/models/street/SM_STR_Pavement_2m.glb");
-    modelManager.load("kerb",
-        "assets/models/street/SM_STR_Kerb_2m.glb");
+    modelManager.load("road","assets/models/street/SM_STR_Road_2m.glb");
+    modelManager.load("pavement","assets/models/street/SM_STR_Pavement_2m.glb");
+    modelManager.load("kerb","assets/models/street/SM_STR_Kerb_2m.glb");
 
     //building props
-    modelManager.load("fasciaChippy",
-        "assets/models/buildings/props/SM_HS_Fascia_Chippy.glb");
-    modelManager.load("sashLit",
-        "assets/models/buildings/props/SM_HS_Sash_Lit.glb");
-    modelManager.load("sashNets",
-        "assets/models/buildings/props/SM_HS_Sash_Nets.glb");
+    modelManager.load("fasciaChippy","assets/models/buildings/props/SM_HS_Fascia_Chippy.glb");
+    modelManager.load("sashLit","assets/models/buildings/props/SM_HS_Sash_Lit.glb");
+    modelManager.load("sashNets","assets/models/buildings/props/SM_HS_Sash_Nets.glb");
 
     //street props
-    modelManager.load("aBoardChippy",
-        "assets/models/street/props/SM_HS_ABoard_Chippy.glb");
-    modelManager.load("pillarBox",
-        "assets/models/street/props/SM_HS_PillarBox.glb");
-    modelManager.load("doubleYellow",
-        "assets/models/street/props/SM_HS_Road_DoubleYellow_2m.glb");
-    modelManager.load("lampPost",
-        "assets/models/street/props/SM_LGT_LampPost_Sodium.glb");
-    modelManager.load("litterBin",
-        "assets/models/street/props/SM_STR_Bin_Litter.glb");
+    modelManager.load("aBoardChippy","assets/models/street/props/SM_HS_ABoard_Chippy.glb");
+    modelManager.load("pillarBox","assets/models/street/props/SM_HS_PillarBox.glb");
+    modelManager.load("doubleYellow","assets/models/street/props/SM_HS_Road_DoubleYellow_2m.glb");
+    modelManager.load("lampPost","assets/models/street/props/SM_LGT_LampPost_Sodium.glb");
+    modelManager.load("litterBin","assets/models/street/props/SM_STR_Bin_Litter.glb");
 
     //generate window variations
     litWindows.clear();
@@ -153,9 +140,26 @@ void OutdoorScene::drawBuildings() {
 
         Vector3 position = {x, 0, -2};
 
+        //shopfronts
         DrawModel(
             modelManager.get(shopfronts1[i + 4]),
             position, 1.0f, WHITE
+        );
+
+        //interior
+        Vector3 interiorPosition = {
+            position.x,
+            position.y,
+            position.z - 0.5f
+        };
+
+        DrawModelEx(
+            modelManager.get("chippyInterior"),
+            interiorPosition,
+            {0, 1, 0},
+            0.0f,
+            {1, 1, 1},
+            WHITE
         );
 
         //chippy sign
@@ -175,6 +179,22 @@ void OutdoorScene::drawBuildings() {
         DrawModelEx(
             modelManager.get(shopfronts2[i + 4]),
             position,
+            {0, 1, 0},
+            180.0f,
+            {1, 1, 1},
+            WHITE
+        );
+
+        //chippy interior (behind shopfront)
+        Vector3 interiorPosition = {
+            position.x,
+            position.y,
+            position.z + 0.5f
+        };
+
+        DrawModelEx(
+            modelManager.get("chippyInterior"),
+            interiorPosition,
             {0, 1, 0},
             180.0f,
             {1, 1, 1},

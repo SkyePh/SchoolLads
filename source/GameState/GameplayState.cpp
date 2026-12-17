@@ -1,6 +1,7 @@
 #include "GameplayState.h"
 #include "../Scene/OutdoorScene.h"
 #include "../Scene/AlfieHouseScene.h"
+#include "../Scene/ChippyScene.h"
 
 void GameplayState::enter() {
     //setup camera
@@ -43,7 +44,7 @@ void GameplayState::update(float deltaTime) {
     }
 
     if (IsKeyPressed(KEY_F2)) {
-        sceneManager.changeScene(new AlfieHouseScene());
+        sceneManager.changeScene(new ChippyScene());
         player.setPosition({0, 0, 0});
     }
 

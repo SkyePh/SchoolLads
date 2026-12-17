@@ -38,6 +38,8 @@ add_executable(SchoolLads
         source/Environment/Weather/Rain.h
         source/Environment/WeatherManager.cpp
         source/Environment/WeatherManager.h
+        source/Scene/ChippyScene.cpp
+        source/Scene/ChippyScene.h
 )
 
 target_link_libraries(SchoolLads PRIVATE raylib)
