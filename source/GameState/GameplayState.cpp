@@ -10,7 +10,7 @@ void GameplayState::enter() {
 
     // //request initial scene
     sceneManager.changeScene(new OutdoorScene());
-    weatherManager.load();
+    weatherManager.load(camera);
     weatherManager.startWeather(WeatherType::Rain);
 
     //load alfie w/ animations
