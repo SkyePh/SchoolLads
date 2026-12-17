@@ -1,10 +1,11 @@
 #include "WeatherManager.h"
 
-void WeatherManager::load() {
-    rain.load();
+void WeatherManager::load(Camera3D& camera) {
+    rain.load(camera);
 }
 
 void WeatherManager::unload() {
+    stopWeather();
     rain.unload();
 }
 
@@ -43,7 +44,7 @@ void WeatherManager::stopWeather() {
 void WeatherManager::update(float deltaTime, Camera3D& camera) {
     switch (currentWeather) {
         case WeatherType::Rain: {
-            rain.update(deltaTime);
+            rain.update(deltaTime, camera);
             break;
         }
 
@@ -56,7 +57,7 @@ void WeatherManager::update(float deltaTime, Camera3D& camera) {
 void WeatherManager::draw(Camera3D& camera) {
     switch (currentWeather) {
         case WeatherType::Rain: {
-            rain.draw(camera);
+            rain.draw();
             break;
         }
 

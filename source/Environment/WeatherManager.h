@@ -13,7 +13,7 @@ private:
 
     Rain rain;
 public:
-    void load();
+    void load(Camera3D& camera);
     void unload();
 
     void startWeather(WeatherType weather);
