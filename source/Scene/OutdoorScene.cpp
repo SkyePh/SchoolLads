@@ -146,16 +146,10 @@ void OutdoorScene::drawBuildings() {
             position, 1.0f, WHITE
         );
 
-        //interior
-        Vector3 interiorPosition = {
-            position.x,
-            position.y,
-            position.z - 0.5f
-        };
-
+        //chippy interior (behind shopfront)
         DrawModelEx(
             modelManager.get("chippyInterior"),
-            interiorPosition,
+            position,
             {0, 1, 0},
             0.0f,
             {1, 1, 1},
@@ -186,15 +180,9 @@ void OutdoorScene::drawBuildings() {
         );
 
         //chippy interior (behind shopfront)
-        Vector3 interiorPosition = {
-            position.x,
-            position.y,
-            position.z + 0.5f
-        };
-
         DrawModelEx(
             modelManager.get("chippyInterior"),
-            interiorPosition,
+            position,
             {0, 1, 0},
             180.0f,
             {1, 1, 1},
