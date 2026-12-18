@@ -2,6 +2,8 @@
 
 #include <iostream>
 #include <string>
+
+#include "../GameState/IntroState.h"
 #include "../GameState/MainMenuState.h"
 
 Game::Game() {
@@ -13,7 +15,7 @@ Game::Game() {
     SetTargetFPS(60);
 
     //init state
-    state = new MainMenuState(*this);
+    state = new IntroState(*this);
     state->enter();
 }
 

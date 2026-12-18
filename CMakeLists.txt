@@ -49,6 +49,8 @@ add_executable(SchoolLads
         source/Environment/WeatherManager.h
         source/Scene/ChippyScene.cpp
         source/Scene/ChippyScene.h
+        source/GameState/IntroState.cpp
+        source/GameState/IntroState.h
 )
 
 target_link_libraries(SchoolLads PRIVATE raylib)
