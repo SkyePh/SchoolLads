@@ -91,8 +91,8 @@ void GameplayState::drawWorld() {
 }
 
 void GameplayState::drawUI() {
-    DrawText("Monday", 20, 20, 20, WHITE);
-    DrawText("07:30", 20, 45, 20, WHITE);
+    DrawText("Version", 20, 20, 20, WHITE);
+    DrawText("0.0.14", 20, 45, 20, WHITE);
 
     std::string playerMoneyUI = std::to_string(player.getMoney());
     DrawText("Money: £", 1150, 40, 20, GREEN);

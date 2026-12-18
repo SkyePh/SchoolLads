@@ -9,7 +9,7 @@
 
 int main() {
     std::cout << "Starting SchoolLads" << std::endl;
-    std::cout << "Version: 0.0.0" << std::endl;
+    std::cout << "Version: 0.0.14" << std::endl;
     std::cout << "Initialize game..." << std::endl;
 
     Game* game = new Game();
