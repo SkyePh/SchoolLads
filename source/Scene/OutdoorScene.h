@@ -12,11 +12,7 @@ private:
 
     ModelManager modelManager;
 
-    std::vector<bool> litWindows;
-
-    void printModelDimensions(const Model& model, const std::string& name); //find model sizes
-    void drawStreet();
-    void drawBuildings();
+    void drawScene();
     void drawProps();
 public:
     void load() override;
