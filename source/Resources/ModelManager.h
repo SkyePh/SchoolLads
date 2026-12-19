@@ -8,6 +8,9 @@ class ModelManager {
 private:
     std::unordered_map<std::string, Model> models; //model dictionary
 
+    Shader alphaShader{};          //discards transparent pixels
+    bool alphaShaderLoaded = false;
+    
 public:
     ModelManager() = default;
     ~ModelManager();
