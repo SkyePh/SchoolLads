@@ -51,6 +51,8 @@ add_executable(SchoolLads
         source/Scene/ChippyScene.h
         source/GameState/IntroState.cpp
         source/GameState/IntroState.h
+        source/Entities/Car.cpp
+        source/Entities/Car.h
 )
 
 target_link_libraries(SchoolLads PRIVATE raylib)

@@ -42,6 +42,7 @@ void OutdoorScene::drawScene() {
         WHITE
     );
 }
+
 //
 // void OutdoorScene::drawProps() {
 //     //advertising board
