@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://dot0p1qkvfo1d"]
+
+[ext_resource type="PackedScene" uid="uid://7uhuisnwq7l0" path="res://assets/models/characters/base/protagonists/alfie/alfie.glb" id="1_jkdl1"]
+[ext_resource type="Script" uid="uid://dp1okmpnhnlhw" path="res://scripts/player/player.gd" id="1_sst0p"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sst0p"]
+size = Vector3(0.26763916, 1.7272949, 0.3508911)
+
+[node name="Alfie" type="CharacterBody3D" unique_id=1304707756]
+script = ExtResource("1_sst0p")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2008206118]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.053619385, 0.85950136, -0.0014953613)
+shape = SubResource("BoxShape3D_sst0p")
+
+[node name="Model" type="Node3D" parent="." unique_id=1082638642]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.0011467934)
+
+[node name="alfie" parent="Model" unique_id=1972007021 instance=ExtResource("1_jkdl1")]
+
+[node name="CameraPivot" type="Node3D" parent="." unique_id=809424695]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+
+[node name="SpringArm3D" type="SpringArm3D" parent="CameraPivot" unique_id=1288268641]
+spring_length = 5.0
+
+[node name="Camera3D" type="Camera3D" parent="CameraPivot/SpringArm3D" unique_id=830422277]
+current = true
