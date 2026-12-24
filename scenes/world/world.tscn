@@ -2,30 +2,77 @@
 
 [ext_resource type="PackedScene" uid="uid://da6c6nnbiwhxl" path="res://assets/models/buildings/terraced_street/custom/HouseWithRoundWindow/HouseWithRoundWindow.glb" id="1_dphjl"]
 [ext_resource type="PackedScene" uid="uid://cqcm3vo3g44ho" path="res://assets/models/buildings/terraced_street/Front_Gardens/SM_TS_Hedge_Privet_2m.glb" id="1_j2gmx"]
+[ext_resource type="Texture2D" uid="uid://b3eay2php5um2" path="res://assets/textures/skybox/sunny/Summer_Cumulus.png" id="1_srmg5"]
 [ext_resource type="PackedScene" uid="uid://lbws2utb2kxj" path="res://assets/models/buildings/terraced_street/Front_Gardens/SM_TS_Front_Garden_Floor_4m.glb" id="2_1yooq"]
 [ext_resource type="PackedScene" uid="uid://q855pbrq5lmq" path="res://assets/models/buildings/terraced_street/Front_Gardens/SM_TS_Garden_Wall_4m.glb" id="3_gb53w"]
+[ext_resource type="PackedScene" uid="uid://br12nrbkuhyc7" path="res://assets/models/props/greenery/SM_CON_Bramble_Clump.glb" id="5_2x71e"]
 [ext_resource type="PackedScene" uid="uid://dukoy0qtte78n" path="res://assets/models/buildings/high_street/Windows/SM_HS_Sash_TV.glb" id="5_5qq27"]
 [ext_resource type="PackedScene" uid="uid://dbqtc1onq6sgv" path="res://assets/models/buildings/high_street/Windows/SM_HS_Sash_Lit.glb" id="6_dlabj"]
 [ext_resource type="PackedScene" uid="uid://vvtxi8pi2a1n" path="res://assets/models/buildings/high_street/Windows/SM_HS_Sash_Nets.glb" id="7_srmg5"]
 [ext_resource type="PackedScene" uid="uid://1jdx3t6amjpx" path="res://assets/models/buildings/high_street/Windows/SM_HS_Sash_LitNets.glb" id="8_umvgx"]
-[ext_resource type="PackedScene" uid="uid://frfhoj0jdxc2" path="res://assets/models/buildings/terraced_street/Street/SM_TS_ForSale_Board.glb" id="9_1yooq"]
+[ext_resource type="PackedScene" uid="uid://dmlm0vh0my15h" path="res://assets/models/buildings/terraced_street/Back_Yard/SM_TS_Yard_Wall_2m.glb" id="9_umvgx"]
+[ext_resource type="PackedScene" uid="uid://cqco5iq5riav3" path="res://assets/models/buildings/terraced_street/Back_Yard/SM_TS_Dustbin_Metal.glb" id="10_71ii3"]
 [ext_resource type="PackedScene" uid="uid://dn1y5oqt8owqm" path="res://assets/models/roads/roadNoPavement.glb" id="10_dlabj"]
 [ext_resource type="PackedScene" uid="uid://dy8ec5otcgjyi" path="res://assets/models/roads/roadLine.glb" id="11_srmg5"]
+[ext_resource type="PackedScene" uid="uid://b5vgvnkt06s" path="res://assets/models/buildings/terraced_street/Back_Yard/SM_TS_Tin_Bath.glb" id="12_6hctx"]
 [ext_resource type="PackedScene" uid="uid://i6wllpedajdp" path="res://assets/models/buildings/terraced_street/Street/SM_STR_Pavement_2m.glb" id="12_umvgx"]
+[ext_resource type="PackedScene" uid="uid://6iwlsfskxpw4" path="res://assets/models/buildings/terraced_street/Back_Yard/SM_TS_Outside_Toilet.glb" id="14_ues17"]
+[ext_resource type="PackedScene" uid="uid://6o084nd80bsw" path="res://assets/models/buildings/terraced_street/Back_Yard/SM_TS_Washing_Line.glb" id="15_mxkvs"]
+[ext_resource type="PackedScene" uid="uid://dnc58nl47k1up" path="res://assets/models/buildings/terraced_street/Back_Yard/SM_TS_Yard_Wall_1m.glb" id="17_bt7bg"]
+[ext_resource type="PackedScene" uid="uid://d176m6fhjrkuj" path="res://assets/models/buildings/terraced_street/Street_Life/SM_TS_Bike_Leaning.glb" id="20_xq18t"]
+[ext_resource type="PackedScene" uid="uid://dyqmmvsjkf514" path="res://assets/models/environment/grass.glb" id="21_rwifv"]
+[ext_resource type="PackedScene" uid="uid://q5sctjxx8mg3" path="res://assets/models/buildings/terraced_street/Street/SM_TS_Satellite_Dish.glb" id="21_x0nq1"]
+[ext_resource type="PackedScene" uid="uid://bdxjwf2qbdh3j" path="res://assets/models/buildings/terraced_street/Street/SM_TS_Street_Nameplate.glb" id="22_rwifv"]
+[ext_resource type="PackedScene" uid="uid://0v8oeschu78c" path="res://assets/models/buildings/terraced_street/Signs/SM_TS_House_Number_06.glb" id="23_wnndm"]
+[ext_resource type="PackedScene" uid="uid://do4q77jgice8q" path="res://assets/models/props/greenery/SM_CON_Tree_Scrappy.glb" id="23_xq18t"]
+[ext_resource type="PackedScene" uid="uid://nbgfbfodfpej" path="res://assets/models/props/greenery/SM_CON_Tree_Dead.glb" id="24_x0nq1"]
+[ext_resource type="PackedScene" uid="uid://di6c7cpg3njox" path="res://assets/models/props/park/SM_CON_Goalposts.glb" id="25_x0nq1"]
+[ext_resource type="PackedScene" uid="uid://jq2vvd1qytia" path="res://assets/models/roads/road_junctions/roadTurn.glb" id="27_ckok1"]
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_dlabj"]
-size = Vector3(31.344738, 0.7583008, 0.48561406)
+[sub_resource type="PanoramaSkyMaterial" id="PanoramaSkyMaterial_umvgx"]
+panorama = ExtResource("1_srmg5")
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_srmg5"]
-size = Vector3(31.344738, 8.540039, 10.376786)
+[sub_resource type="Sky" id="Sky_srmg5"]
+sky_material = SubResource("PanoramaSkyMaterial_umvgx")
+
+[sub_resource type="Environment" id="Environment_mxkvs"]
+background_mode = 2
+sky = SubResource("Sky_srmg5")
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_j2gmx"]
-size = Vector3(31.344738, 0.7583008, 0.48561406)
+size = Vector3(32.012703, 0.7583008, 0.48561406)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_umvgx"]
 size = Vector3(31.344738, 8.234589, 10.308483)
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_ckok1"]
+size = Vector3(31.930683, 8.54, 7.0135555)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2x71e"]
+size = Vector3(28.118916, 8.54, 6.507378)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wnndm"]
+size = Vector3(2.7234545, 8.54, 2.9458888)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_26xou"]
+size = Vector3(3.8548913, 2.054922, 0.37931645)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jyr8v"]
+size = Vector3(4.1861124, 2.054922, 0.37931645)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dlabj"]
+size = Vector3(30.501286, 0.7583008, 0.48561406)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_srmg5"]
+size = Vector3(27.761236, 8.540039, 10.376786)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_5o5dd"]
+size = Vector3(3.810273, 8.540039, 7.190224)
+
 [node name="World" type="Node3D" unique_id=1147908534]
+
+[node name="Skybox" type="WorldEnvironment" parent="." unique_id=1907753737]
+environment = SubResource("Environment_mxkvs")
 
 [node name="Environment" type="Node3D" parent="." unique_id=1670008956]
 
@@ -34,7 +81,7 @@ size = Vector3(31.344738, 8.234589, 10.308483)
 [node name="Suburbs" type="Node3D" parent="Buildings" unique_id=1475903167]
 
 [node name="Wing1" type="Node3D" parent="Buildings/Suburbs" unique_id=1985538187]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -10.545386)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.15401506, 0, -10.545386)
 
 [node name="FrontGarden" type="Node3D" parent="Buildings/Suburbs/Wing1" unique_id=1493614411]
 
@@ -188,12 +235,24 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.879951, 0, 2.9668221)
 [node name="SM_TS_Garden_Wall_4m9" parent="Buildings/Suburbs/Wing1/FrontGarden" unique_id=1803424230 instance=ExtResource("3_gb53w")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.864767, 0, 3.2277627)
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Buildings/Suburbs/Wing1/FrontGarden" unique_id=122717065]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.13, 3.854, 17.023413)
+[node name="StaticBody3D" type="StaticBody3D" parent="Buildings/Suburbs/Wing1/FrontGarden" unique_id=1675180507]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 15.999519, 3.854, 4.094305)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Buildings/Suburbs/Wing1/FrontGarden/StaticBody3D" unique_id=1418974875]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6456127, -3.4958496, 0.96318007)
-shape = SubResource("BoxShape3D_dlabj")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Buildings/Suburbs/Wing1/FrontGarden/StaticBody3D" unique_id=1020270120]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.083621025, -3.4958496, 0.8643184)
+shape = SubResource("BoxShape3D_j2gmx")
+
+[node name="SM_CON_Bramble_Clump2" parent="Buildings/Suburbs/Wing1/FrontGarden" unique_id=1599231932 instance=ExtResource("5_2x71e")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6209915, 0, 3.7704697)
+
+[node name="SM_CON_Bramble_Clump3" parent="Buildings/Suburbs/Wing1/FrontGarden" unique_id=1165465991 instance=ExtResource("5_2x71e")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.440119, 0, 3.7704697)
+
+[node name="SM_CON_Bramble_Clump4" parent="Buildings/Suburbs/Wing1/FrontGarden" unique_id=1351844191 instance=ExtResource("5_2x71e")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.759108, 0, 3.7704697)
+
+[node name="SM_CON_Bramble_Clump5" parent="Buildings/Suburbs/Wing1/FrontGarden" unique_id=1075157183 instance=ExtResource("5_2x71e")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.200878, 0, 3.7704697)
 
 [node name="Houses" type="Node3D" parent="Buildings/Suburbs/Wing1" unique_id=1849617127]
 
@@ -220,12 +279,12 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23.838146, 0, 0)
 [node name="HouseWithRoundWindow8" parent="Buildings/Suburbs/Wing1/Houses" unique_id=1101300426 instance=ExtResource("1_dphjl")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.821264, 0, 0)
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Buildings/Suburbs/Wing1/Houses" unique_id=1114124959]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.13, 3.854, 26.98)
+[node name="StaticBody3D" type="StaticBody3D" parent="Buildings/Suburbs/Wing1/Houses" unique_id=1848551551]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.13, 3.854, -16.02313)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Buildings/Suburbs/Wing1/Houses/StaticBody3D" unique_id=874230080]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.052581787, -0.14404297, -1.4769783)
-shape = SubResource("BoxShape3D_srmg5")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Buildings/Suburbs/Wing1/Houses/StaticBody3D" unique_id=1354451725]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.13460732, 0.14289856, 11.659061)
+shape = SubResource("BoxShape3D_umvgx")
 
 [node name="Windows" type="Node3D" parent="Buildings/Suburbs/Wing1" unique_id=1973695293]
 
@@ -250,8 +309,786 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8510895, 2.8583431, 0.00066
 [node name="SM_HS_Sash_Nets2" parent="Buildings/Suburbs/Wing1/Windows" unique_id=949965470 instance=ExtResource("7_srmg5")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.644585, 2.896543, 0.05498743)
 
+[node name="BackGarder" type="Node3D" parent="Buildings/Suburbs/Wing1" unique_id=1528294656]
+
+[node name="SM_TS_Yard_Wall_2m2" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=286922850 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.026988626, 0, -9.466271)
+
+[node name="SM_TS_Yard_Wall_2m3" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1303955448 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.026988626, 0, -11.45061)
+
+[node name="SM_TS_Yard_Wall_2m4" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1890979764 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.9223108, 0, -9.466271)
+
+[node name="SM_TS_Yard_Wall_2m5" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=488140027 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.9223108, 0, -11.45061)
+
+[node name="SM_TS_Yard_Wall_2m6" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1035091822 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 7.929514, 0, -9.466271)
+
+[node name="SM_TS_Yard_Wall_2m7" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1482821860 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 7.929514, 0, -11.45061)
+
+[node name="SM_TS_Yard_Wall_2m8" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=600654602 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11.900025, 0, -9.466271)
+
+[node name="SM_TS_Yard_Wall_2m9" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1351105072 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11.900025, 0, -11.45061)
+
+[node name="SM_TS_Yard_Wall_2m10" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=186629932 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15.842763, 0, -9.466271)
+
+[node name="SM_TS_Yard_Wall_2m11" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=220023443 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15.842763, 0, -11.45061)
+
+[node name="SM_TS_Yard_Wall_2m12" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=417484384 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 19.83466, 0, -9.466271)
+
+[node name="SM_TS_Yard_Wall_2m13" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=829996036 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 19.83466, 0, -11.45061)
+
+[node name="SM_TS_Yard_Wall_2m14" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1403811918 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 23.786316, 0, -9.466271)
+
+[node name="SM_TS_Yard_Wall_2m15" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1032840203 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 23.786316, 0, -11.45061)
+
+[node name="SM_TS_Yard_Wall_2m16" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=381650485 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 27.771732, 0, -9.466271)
+
+[node name="SM_TS_Yard_Wall_2m17" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1895296965 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 27.771732, 0, -11.45061)
+
+[node name="SM_TS_Yard_Wall_2m18" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=818942000 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 27.771732, 0, -9.466271)
+
+[node name="SM_TS_Yard_Wall_2m19" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1313912711 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 27.771732, 0, -11.45061)
+
+[node name="SM_TS_Yard_Wall_2m20" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=841774112 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 31.73109, 0, -10.256305)
+
+[node name="SM_TS_Yard_Wall_2m21" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=981782645 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 31.73109, 0, -8.397143)
+
+[node name="SM_TS_Yard_Wall_2m22" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=600412391 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 31.73109, 0, -6.4459066)
+
+[node name="SM_TS_Yard_Wall_2m23" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1780083976 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 31.73109, 0, -10.256305)
+
+[node name="SM_TS_Yard_Wall_2m24" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1247446725 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 31.73109, 0, -8.397143)
+
+[node name="SM_TS_Yard_Wall_2m25" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1516112397 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 31.73109, 0, -6.4459066)
+
+[node name="SM_TS_Dustbin_Metal2" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1903921323 instance=ExtResource("10_71ii3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.683231, -0.009320974, -8.955089)
+
+[node name="SM_TS_Dustbin_Metal3" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=428058359 instance=ExtResource("10_71ii3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.006433, -0.009320974, -9.624223)
+
+[node name="SM_TS_Dustbin_Metal4" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=324122115 instance=ExtResource("10_71ii3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.32722, -0.009320974, -9.831853)
+
+[node name="SM_TS_Dustbin_Metal5" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1832768793 instance=ExtResource("10_71ii3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.370808, -0.009320974, -9.831853)
+
+[node name="SM_TS_Dustbin_Metal6" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=167834829 instance=ExtResource("10_71ii3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.000761, -0.009320974, -9.831853)
+
+[node name="SM_TS_Dustbin_Metal7" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1944515630 instance=ExtResource("10_71ii3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.810756, -0.009320974, -8.603925)
+
+[node name="SM_TS_Dustbin_Metal8" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=2033976151 instance=ExtResource("10_71ii3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.442644, -0.009320974, -9.978015)
+
+[node name="SM_TS_Dustbin_Metal9" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=118872922 instance=ExtResource("10_71ii3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5640993, -0.009320974, -12.772672)
+
+[node name="SM_TS_Washing_Line2" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1266277972 instance=ExtResource("15_mxkvs")]
+transform = Transform3D(0.7660444, 0, 0.6427875, 0, 1, 0, -0.6427875, 0, 0.7660444, 28.275652, 0, -10.040908)
+
+[node name="SM_TS_Washing_Line3" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1886408362 instance=ExtResource("15_mxkvs")]
+transform = Transform3D(0.041025996, 0, -0.999158, 0, 1, 0, 0.999158, 0, 0.041025996, 22.941467, 0, -12.843076)
+
+[node name="SM_TS_Washing_Line4" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=908809698 instance=ExtResource("15_mxkvs")]
+transform = Transform3D(0.20650038, 0, -0.9784465, 0, 1, 0, 0.9784465, 0, 0.20650038, 17.989, 0, -12.843076)
+
+[node name="SM_TS_Washing_Line5" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1233957246 instance=ExtResource("15_mxkvs")]
+transform = Transform3D(0.523364, 0, -0.8521092, 0, 1, 0, 0.8521092, 0, 0.523364, 4.7899284, 0, -12.843076)
+
+[node name="SM_TS_Washing_Line6" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1370689026 instance=ExtResource("15_mxkvs")]
+transform = Transform3D(0.04757315, 0, -0.99886775, 0, 1, 0, 0.99886775, 0, 0.04757315, 2.7133698, 0, -12.843076)
+
+[node name="SM_TS_Tin_Bath2" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=119276571 instance=ExtResource("12_6hctx")]
+transform = Transform3D(0.99420524, 0.09410398, -0.051967163, 0.106250435, -0.786726, 0.6080896, 0.016339723, -0.6100874, -0.79216576, 24.713213, 0.44014713, -9.396813)
+
+[node name="SM_TS_Yard_Wall_2m26" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=586698230 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.889784, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_2m27" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1725415024 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.889784, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_2m28" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=748167401 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.874027, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_1m2" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=2077507586 instance=ExtResource("17_bt7bg")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 31.723902, 0, -12.174544)
+
+[node name="SM_TS_Yard_Wall_2m29" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1375380979 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.889784, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_2m30" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1784589699 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.874027, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_2m31" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=578691409 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23.95465, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_2m32" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=667267599 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.938894, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_2m33" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1067132706 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.957172, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_2m34" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1032629342 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.941416, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_2m35" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1881725452 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.972237, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_2m36" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1555391151 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.95648, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_2m37" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=736647581 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.011021, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_2m38" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1059045447 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.995264, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_2m39" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=683603465 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.062525, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_2m40" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=294754065 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.046768, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_2m41" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=853863117 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.009761, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_2m42" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1589513947 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.9940042, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_2m43" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=515722878 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0713408, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_2m44" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=50963651 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0555842, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_1m3" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=931970454 instance=ExtResource("17_bt7bg")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 31.723902, 0, -12.174544)
+
+[node name="SM_TS_Outside_Toilet2" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1221207184 instance=ExtResource("14_ues17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.295918, 2.3841858e-07, -11.706134)
+
+[node name="SM_TS_Outside_Toilet3" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1670388731 instance=ExtResource("14_ues17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.459665, 2.3841858e-07, -11.706134)
+
+[node name="SM_TS_Outside_Toilet4" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1720395295 instance=ExtResource("14_ues17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.243894, 2.3841858e-07, -11.706134)
+
+[node name="SM_TS_Bike_Leaning2" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1739536597 instance=ExtResource("20_xq18t")]
+transform = Transform3D(1, 0, 0, 0, 0.9820682, -0.18852621, 0, 0.18852621, 0.9820682, 1.2977595, 0, -9.733764)
+
+[node name="SM_TS_Satellite_Dish2" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1709375245 instance=ExtResource("21_x0nq1")]
+transform = Transform3D(1, 0, 0, 0, 0.8299101, 0.55789703, 0, -0.55789703, 0.8299101, 4.526692, 7.3889856, -2.1700974)
+
+[node name="SM_TS_Satellite_Dish3" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1292532752 instance=ExtResource("21_x0nq1")]
+transform = Transform3D(1, 0, 0, 0, 0.8299101, 0.55789703, 0, -0.55789703, 0.8299101, 18.457008, 7.3889856, -2.1700974)
+
+[node name="SM_TS_Street_Nameplate2" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=125835990 instance=ExtResource("22_rwifv")]
+transform = Transform3D(-5.8301815e-08, 0, 1, 0, 1.2557256, 0, -1.3337901, 0, -4.371139e-08, 31.829887, 3.814333, -0.6790066)
+
+[node name="SM_CON_Tree_Scrappy2" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=650319921 instance=ExtResource("23_xq18t")]
+transform = Transform3D(1, 0, 0, 0, 1.1998034, 0, 0, 0, 1.0963901, 28.771608, -4.7683716e-07, -12.302823)
+
+[node name="SM_CON_Tree_Dead2" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=25777440 instance=ExtResource("24_x0nq1")]
+transform = Transform3D(0.87351257, 0, 0, 0, 0.78358984, 0, 0, 0, 1, 20.808329, 0, -11.466828)
+
+[node name="SM_CON_Tree_Scrappy3" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1473588876 instance=ExtResource("23_xq18t")]
+transform = Transform3D(1, 0, 0, 0, 0.8847897, 0, 0, 0, 1.1836642, 13.601073, 0, -12.712815)
+
+[node name="SM_CON_Tree_Dead3" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1152449906 instance=ExtResource("24_x0nq1")]
+transform = Transform3D(-0.22109887, 0, -0.9752514, 0, 1, 0, 0.9752514, 0, -0.22109887, 0.55598354, 0, -11.479259)
+
+[node name="SM_CON_Goalposts2" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=535359658 instance=ExtResource("25_x0nq1")]
+transform = Transform3D(5.333193e-09, 0, -0.4505275, 0, 0.6673522, 0, 0.4472324, 0, 5.3724865e-09, 7.2590027, 0, -11.123969)
+
+[node name="grass" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1674064620 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 3.8959045, 0.14489555, -13.264383)
+
+[node name="grass2" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=701120321 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 1.9367847, 0.14489555, -13.264383)
+
+[node name="grass3" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=2118563589 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 3.8959045, 0.14489555, -11.307943)
+
+[node name="grass4" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=505434745 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 1.9367847, 0.14489555, -11.307943)
+
+[node name="grass5" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=519730370 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 3.8959045, 0.14489555, -9.335012)
+
+[node name="grass7" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=77396769 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 3.8959045, 0.14489555, -7.5044746)
+
+[node name="grass6" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=231901329 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 1.9367847, 0.25249934, -9.335012)
+
+[node name="grass8" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1326637021 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 7.8179836, 0.14489555, -13.264381)
+
+[node name="grass9" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=327901777 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 5.858862, 0.14489555, -13.264381)
+
+[node name="grass10" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1616316126 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 7.8179836, 0.14489555, -11.307941)
+
+[node name="grass11" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1661294206 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 5.858862, 0.14489555, -11.307941)
+
+[node name="grass12" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1759136334 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 7.8179836, 0.14489555, -9.335011)
+
+[node name="grass13" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1972720709 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 7.8179855, 0.14489555, -7.5044746)
+
+[node name="grass14" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=338500058 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 5.8588657, 0.25249934, -9.335011)
+
+[node name="grass15" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1966710237 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 11.944025, 0.14489555, -13.264381)
+
+[node name="grass16" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=968080762 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 9.984903, 0.14489555, -13.264381)
+
+[node name="grass17" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=148523392 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 11.944025, 0.14489555, -11.307941)
+
+[node name="grass18" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1618371863 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 9.984903, 0.14489555, -11.307941)
+
+[node name="grass19" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1958400302 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 11.944025, 0.14489555, -9.335011)
+
+[node name="grass20" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1003013099 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 11.944029, 0.14489555, -7.5044746)
+
+[node name="grass21" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=2019554711 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 9.984907, 0.25249934, -9.335011)
+
+[node name="grass22" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1089188439 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 15.759214, 0.14489555, -13.264381)
+
+[node name="grass23" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1399524521 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 13.800093, 0.14489555, -13.264381)
+
+[node name="grass24" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1678623712 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 15.759214, 0.14489555, -11.307941)
+
+[node name="grass25" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=757784438 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 13.800093, 0.14489555, -11.307941)
+
+[node name="grass26" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1038272046 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 15.759214, 0.14489555, -9.335011)
+
+[node name="grass27" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1481670647 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 15.759218, 0.14489555, -7.5044746)
+
+[node name="grass29" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=839218989 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 19.749975, 0.14489555, -13.264381)
+
+[node name="grass30" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=2139346228 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 17.790854, 0.14489555, -13.264381)
+
+[node name="grass31" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1476468974 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 19.749975, 0.14489555, -11.307941)
+
+[node name="grass32" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=2088073164 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 17.790854, 0.14489555, -11.307941)
+
+[node name="grass33" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1329980848 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 19.749975, 0.14489555, -9.335011)
+
+[node name="grass34" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1459525999 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 19.749979, 0.14489555, -7.5044746)
+
+[node name="grass35" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=252658369 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 23.801628, 0.14489555, -13.2643795)
+
+[node name="grass36" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=344299543 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 21.842506, 0.14489555, -13.2643795)
+
+[node name="grass37" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=171456609 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 23.801628, 0.14489555, -11.30794)
+
+[node name="grass38" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1005917740 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 21.842506, 0.14489555, -11.30794)
+
+[node name="grass39" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=930453461 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 23.80163, 0.14489555, -9.335009)
+
+[node name="grass40" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=706006217 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 23.801634, 0.14489555, -7.5044727)
+
+[node name="grass41" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1850007636 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 27.710064, 0.14489555, -13.2643795)
+
+[node name="grass42" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=866065745 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 25.750942, 0.14489555, -13.2643795)
+
+[node name="grass43" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1861759788 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 27.710064, 0.14489555, -11.30794)
+
+[node name="grass44" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1612077417 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 25.750942, 0.14489555, -11.30794)
+
+[node name="grass45" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=598184270 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 27.710068, 0.14489555, -9.335009)
+
+[node name="grass46" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1385635632 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 27.710072, 0.14489555, -7.5044727)
+
+[node name="grass47" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=724418917 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 31.653635, 0.14489555, -13.2643795)
+
+[node name="grass48" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=790204235 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 29.694513, 0.14489555, -13.2643795)
+
+[node name="grass49" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1697206461 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 31.653635, 0.14489555, -11.30794)
+
+[node name="grass50" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=44891214 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 29.694513, 0.14489555, -11.30794)
+
+[node name="grass51" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=573443760 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 31.65364, 0.14489555, -9.335009)
+
+[node name="grass52" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1526791145 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 31.653645, 0.14489555, -7.5044727)
+
+[node name="grass28" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=489296632 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 9.984907, 0.25249934, -9.335011)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Buildings/Suburbs/Wing1/BackGarder" unique_id=1375915588]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.13, 3.854, -10.075309)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Buildings/Suburbs/Wing1/BackGarder/StaticBody3D" unique_id=1552975016]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.37758446, -0.14404297, 0.12893105)
+shape = SubResource("BoxShape3D_ckok1")
+
 [node name="Wing2" type="Node3D" parent="Buildings/Suburbs" unique_id=114419987]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.5092745)
+
+[node name="BackGarder" type="Node3D" parent="Buildings/Suburbs/Wing2" unique_id=2109472151]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 32.132893, 0, 10.956985)
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=924902912]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 16.002897, 3.854, -8.891987)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Buildings/Suburbs/Wing2/BackGarder/StaticBody3D" unique_id=1900719085]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8398075, -0.14404297, 1.308403)
+shape = SubResource("BoxShape3D_2x71e")
+
+[node name="RichiesBackyardExtensionRoom" type="StaticBody3D" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1481900047]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0.16368484, 3.854, -8.891987)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Buildings/Suburbs/Wing2/BackGarder/RichiesBackyardExtensionRoom" unique_id=385327763]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0689182, -0.14404297, -0.79110146)
+shape = SubResource("BoxShape3D_wnndm")
+
+[node name="RichiesBackyardBackWall" type="StaticBody3D" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1959752275]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0.16368675, 3.854, -15.2913475)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Buildings/Suburbs/Wing2/BackGarder/RichiesBackyardBackWall" unique_id=1376841332]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6346359, -2.9261527, -2.033615)
+shape = SubResource("BoxShape3D_26xou")
+
+[node name="RichiesBackyardSideWall" type="StaticBody3D" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=403644578]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0.16368675, 3.854, -14.047819)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Buildings/Suburbs/Wing2/BackGarder/RichiesBackyardSideWall" unique_id=577638153]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.12094498, -2.9261527, -2.6511517)
+shape = SubResource("BoxShape3D_jyr8v")
+
+[node name="SM_TS_Yard_Wall_2m2" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1063658675 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.026988626, 0, -9.466271)
+
+[node name="SM_TS_Yard_Wall_2m3" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=2083216702 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.026988626, 0, -11.45061)
+
+[node name="SM_TS_Yard_Wall_2m4" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1292915062 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.9223108, 0, -9.466271)
+
+[node name="SM_TS_Yard_Wall_2m5" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1316055157 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.9223108, 0, -11.45061)
+
+[node name="SM_TS_Yard_Wall_2m6" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1626830278 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 7.929514, 0, -9.466271)
+
+[node name="SM_TS_Yard_Wall_2m7" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=107720647 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 7.929514, 0, -11.45061)
+
+[node name="SM_TS_Yard_Wall_2m8" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=8256187 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11.900025, 0, -9.466271)
+
+[node name="SM_TS_Yard_Wall_2m9" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1087115711 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 11.900025, 0, -11.45061)
+
+[node name="SM_TS_Yard_Wall_2m10" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1603793307 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15.842763, 0, -9.466271)
+
+[node name="SM_TS_Yard_Wall_2m11" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1428947100 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 15.842763, 0, -11.45061)
+
+[node name="SM_TS_Yard_Wall_2m12" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1787565681 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 19.83466, 0, -9.466271)
+
+[node name="SM_TS_Yard_Wall_2m13" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=628783016 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 19.83466, 0, -11.45061)
+
+[node name="SM_TS_Yard_Wall_2m14" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1952902854 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 23.786316, 0, -9.466271)
+
+[node name="SM_TS_Yard_Wall_2m15" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1789825496 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 23.786316, 0, -11.45061)
+
+[node name="SM_TS_Yard_Wall_2m16" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1380058975 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 27.771732, 0, -9.466271)
+
+[node name="SM_TS_Yard_Wall_2m17" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1964629969 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 27.771732, 0, -11.45061)
+
+[node name="SM_TS_Yard_Wall_2m18" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=950197851 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 27.771732, 0, -9.466271)
+
+[node name="SM_TS_Yard_Wall_2m19" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1811478074 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 27.771732, 0, -11.45061)
+
+[node name="SM_TS_Yard_Wall_2m20" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=2071921125 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 31.73109, 0, -10.256305)
+
+[node name="SM_TS_Yard_Wall_2m21" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1482416028 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 31.73109, 0, -8.397143)
+
+[node name="SM_TS_Yard_Wall_2m22" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=301302765 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 31.73109, 0, -6.4459066)
+
+[node name="SM_TS_Yard_Wall_2m23" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=609156033 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 31.73109, 0, -10.256305)
+
+[node name="SM_TS_Yard_Wall_2m24" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1472579443 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 31.73109, 0, -8.397143)
+
+[node name="SM_TS_Yard_Wall_2m25" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=369453113 instance=ExtResource("9_umvgx")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 31.73109, 0, -6.4459066)
+
+[node name="SM_TS_Dustbin_Metal2" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=880003161 instance=ExtResource("10_71ii3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.683231, -0.009320974, -8.955089)
+
+[node name="SM_TS_Dustbin_Metal3" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=2025195787 instance=ExtResource("10_71ii3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.006433, -0.009320974, -9.624223)
+
+[node name="SM_TS_Dustbin_Metal4" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1557577259 instance=ExtResource("10_71ii3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.32722, -0.009320974, -9.831853)
+
+[node name="SM_TS_Dustbin_Metal5" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=220409068 instance=ExtResource("10_71ii3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.370808, -0.009320974, -9.831853)
+
+[node name="SM_TS_Dustbin_Metal6" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1761172693 instance=ExtResource("10_71ii3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.000761, -0.009320974, -9.831853)
+
+[node name="SM_TS_Dustbin_Metal7" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=348530857 instance=ExtResource("10_71ii3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.810756, -0.009320974, -8.603925)
+
+[node name="SM_TS_Dustbin_Metal8" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=682421171 instance=ExtResource("10_71ii3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.442644, -0.009320974, -9.978015)
+
+[node name="SM_TS_Dustbin_Metal9" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=354035127 instance=ExtResource("10_71ii3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5640993, -0.009320974, -12.772672)
+
+[node name="SM_TS_Washing_Line2" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1628447709 instance=ExtResource("15_mxkvs")]
+transform = Transform3D(0.7660444, 0, 0.6427875, 0, 1, 0, -0.6427875, 0, 0.7660444, 28.275652, 0, -10.040908)
+
+[node name="SM_TS_Washing_Line3" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1421309545 instance=ExtResource("15_mxkvs")]
+transform = Transform3D(0.041025996, 0, -0.999158, 0, 1, 0, 0.999158, 0, 0.041025996, 22.941467, 0, -12.843076)
+
+[node name="SM_TS_Washing_Line4" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=939261124 instance=ExtResource("15_mxkvs")]
+transform = Transform3D(0.20650038, 0, -0.9784465, 0, 1, 0, 0.9784465, 0, 0.20650038, 17.989, 0, -12.843076)
+
+[node name="SM_TS_Washing_Line5" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1956255264 instance=ExtResource("15_mxkvs")]
+transform = Transform3D(0.523364, 0, -0.8521092, 0, 1, 0, 0.8521092, 0, 0.523364, 4.7899284, 0, -12.843076)
+
+[node name="SM_TS_Washing_Line6" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=476279379 instance=ExtResource("15_mxkvs")]
+transform = Transform3D(0.04757315, 0, -0.99886775, 0, 1, 0, 0.99886775, 0, 0.04757315, 2.7133698, 0, -12.843076)
+
+[node name="SM_TS_Tin_Bath2" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=905281245 instance=ExtResource("12_6hctx")]
+transform = Transform3D(0.99420524, 0.09410398, -0.051967163, 0.106250435, -0.786726, 0.6080896, 0.016339723, -0.6100874, -0.79216576, 24.713213, 0.44014713, -9.396813)
+
+[node name="SM_TS_Yard_Wall_2m26" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1943597343 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.889784, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_2m27" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=242669052 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.889784, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_2m28" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1335327613 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.874027, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_1m2" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1585444784 instance=ExtResource("17_bt7bg")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 31.723902, 0, -12.174544)
+
+[node name="SM_TS_Yard_Wall_2m29" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1752093895 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.889784, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_2m30" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=924703414 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.874027, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_2m31" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=462369898 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23.95465, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_2m32" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=804664060 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.938894, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_2m33" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1533751079 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.957172, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_2m34" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=414696469 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.941416, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_2m35" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=629552916 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.972237, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_2m36" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=411792640 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.95648, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_2m37" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=735856671 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.011021, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_2m38" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=711975982 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.995264, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_2m39" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=639925728 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.062525, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_2m40" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1485279996 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.046768, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_2m41" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=789709285 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.009761, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_2m42" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1440752315 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.9940042, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_2m43" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=613632178 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0713408, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_2m44" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=440749631 instance=ExtResource("9_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0555842, 0, -13.310693)
+
+[node name="SM_TS_Yard_Wall_1m3" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=527125952 instance=ExtResource("17_bt7bg")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 31.723902, 0, -12.174544)
+
+[node name="SM_TS_Outside_Toilet2" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=923550191 instance=ExtResource("14_ues17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.295918, 2.3841858e-07, -11.706134)
+
+[node name="SM_TS_Outside_Toilet3" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1150575916 instance=ExtResource("14_ues17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.459665, 2.3841858e-07, -11.706134)
+
+[node name="SM_TS_Outside_Toilet4" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1304451812 instance=ExtResource("14_ues17")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.243894, 2.3841858e-07, -11.706134)
+
+[node name="SM_TS_Bike_Leaning2" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1758488676 instance=ExtResource("20_xq18t")]
+transform = Transform3D(1, 0, 0, 0, 0.9820682, -0.18852621, 0, 0.18852621, 0.9820682, 1.2977595, 0, -9.733764)
+
+[node name="SM_TS_Satellite_Dish2" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1558097698 instance=ExtResource("21_x0nq1")]
+transform = Transform3D(1, 0, 0, 0, 0.8299101, 0.55789703, 0, -0.55789703, 0.8299101, 4.526692, 7.3889856, -2.1700974)
+
+[node name="SM_TS_Satellite_Dish3" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=532144454 instance=ExtResource("21_x0nq1")]
+transform = Transform3D(1, 0, 0, 0, 0.8299101, 0.55789703, 0, -0.55789703, 0.8299101, 27.467884, 7.3889856, -2.1700954)
+
+[node name="SM_TS_Street_Nameplate2" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1843818731 instance=ExtResource("22_rwifv")]
+transform = Transform3D(-5.8301815e-08, 0, 1, 0, 1.2557256, 0, -1.3337901, 0, -4.371139e-08, 31.829887, 3.814333, -0.6790066)
+
+[node name="SM_CON_Tree_Scrappy2" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1635242004 instance=ExtResource("23_xq18t")]
+transform = Transform3D(1, 0, 0, 0, 1.1998034, 0, 0, 0, 1.0963901, 28.771608, -4.7683716e-07, -12.302823)
+
+[node name="SM_CON_Tree_Dead2" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=237149339 instance=ExtResource("24_x0nq1")]
+transform = Transform3D(0.87351257, 0, 0, 0, 0.78358984, 0, 0, 0, 1, 20.808329, 0, -11.466828)
+
+[node name="SM_CON_Tree_Scrappy3" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1523523801 instance=ExtResource("23_xq18t")]
+transform = Transform3D(1, 0, 0, 0, 0.8847897, 0, 0, 0, 1.1836642, 13.601073, 0, -12.712815)
+
+[node name="SM_CON_Tree_Dead3" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=561779829 instance=ExtResource("24_x0nq1")]
+transform = Transform3D(-0.22109887, 0, -0.9752514, 0, 1, 0, 0.9752514, 0, -0.22109887, 0.55598354, 0, -11.479259)
+
+[node name="SM_CON_Goalposts2" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1148436923 instance=ExtResource("25_x0nq1")]
+transform = Transform3D(5.333193e-09, 0, -0.4505275, 0, 0.6673522, 0, 0.4472324, 0, 5.3724865e-09, 7.2590027, 0, -11.123969)
+
+[node name="grass" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1424750712 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 3.8959045, 0.14489555, -13.264383)
+
+[node name="grass2" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=856370488 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 1.9367847, 0.14489555, -13.264383)
+
+[node name="grass3" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=755108087 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 3.8959045, 0.14489555, -11.307943)
+
+[node name="grass4" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1893053162 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 1.9367847, 0.14489555, -11.307943)
+
+[node name="grass5" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1717169973 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 3.8959045, 0.14489555, -9.335012)
+
+[node name="grass7" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=380186236 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 3.8959045, 0.14489555, -7.5044746)
+
+[node name="grass6" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=69922526 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 1.9367847, 0.25249934, -9.335012)
+
+[node name="grass8" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=151731725 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 7.8179836, 0.14489555, -13.264381)
+
+[node name="grass9" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1407025000 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 5.858862, 0.14489555, -13.264381)
+
+[node name="grass10" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1828811564 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 7.8179836, 0.14489555, -11.307941)
+
+[node name="grass11" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=2004529517 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 5.858862, 0.14489555, -11.307941)
+
+[node name="grass12" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1005185910 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 7.8179836, 0.14489555, -9.335011)
+
+[node name="grass13" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=754535945 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 7.8179855, 0.14489555, -7.5044746)
+
+[node name="grass14" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=391341300 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 5.8588657, 0.25249934, -9.335011)
+
+[node name="grass15" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=615488588 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 11.944025, 0.14489555, -13.264381)
+
+[node name="grass16" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1651112130 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 9.984903, 0.14489555, -13.264381)
+
+[node name="grass17" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=642898284 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 11.944025, 0.14489555, -11.307941)
+
+[node name="grass18" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1826025637 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 9.984903, 0.14489555, -11.307941)
+
+[node name="grass19" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1178304984 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 11.944025, 0.14489555, -9.335011)
+
+[node name="grass20" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1393990169 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 11.944029, 0.14489555, -7.5044746)
+
+[node name="grass21" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1615225948 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 9.984907, 0.25249934, -9.335011)
+
+[node name="grass22" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1020493799 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 15.759214, 0.14489555, -13.264381)
+
+[node name="grass23" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1133500218 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 13.800093, 0.14489555, -13.264381)
+
+[node name="grass24" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=318658763 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 15.759214, 0.14489555, -11.307941)
+
+[node name="grass25" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=311275127 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 13.800093, 0.14489555, -11.307941)
+
+[node name="grass26" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=2032210193 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 15.759214, 0.14489555, -9.335011)
+
+[node name="grass27" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1606253850 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 15.759218, 0.14489555, -7.5044746)
+
+[node name="grass29" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1796557782 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 19.749975, 0.14489555, -13.264381)
+
+[node name="grass30" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1724002825 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 17.790854, 0.14489555, -13.264381)
+
+[node name="grass31" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1006659076 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 19.749975, 0.14489555, -11.307941)
+
+[node name="grass32" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=188532263 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 17.790854, 0.14489555, -11.307941)
+
+[node name="grass33" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=936919562 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 19.749975, 0.14489555, -9.335011)
+
+[node name="grass34" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=137126706 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 19.749979, 0.14489555, -7.5044746)
+
+[node name="grass35" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=851873655 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 23.801628, 0.14489555, -13.2643795)
+
+[node name="grass36" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1771809860 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 21.842506, 0.14489555, -13.2643795)
+
+[node name="grass37" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1028216541 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 23.801628, 0.14489555, -11.30794)
+
+[node name="grass38" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1353960471 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 21.842506, 0.14489555, -11.30794)
+
+[node name="grass39" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=2099160190 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 23.80163, 0.14489555, -9.335009)
+
+[node name="grass40" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=2055343655 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 23.801634, 0.14489555, -7.5044727)
+
+[node name="grass41" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=348626398 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 27.710064, 0.14489555, -13.2643795)
+
+[node name="grass42" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1921577937 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 25.750942, 0.14489555, -13.2643795)
+
+[node name="grass43" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1912641549 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 27.710064, 0.14489555, -11.30794)
+
+[node name="grass44" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=763390668 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 25.750942, 0.14489555, -11.30794)
+
+[node name="grass45" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1357508039 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 27.710068, 0.14489555, -9.335009)
+
+[node name="grass46" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=753379611 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 27.710072, 0.14489555, -7.5044727)
+
+[node name="grass47" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1924169198 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 31.653635, 0.14489555, -13.2643795)
+
+[node name="grass48" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1276728387 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 29.694513, 0.14489555, -13.2643795)
+
+[node name="grass49" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1253289732 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 31.653635, 0.14489555, -11.30794)
+
+[node name="grass50" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1142052068 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 29.694513, 0.14489555, -11.30794)
+
+[node name="grass51" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1127729516 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 31.65364, 0.14489555, -9.335009)
+
+[node name="grass52" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1805970896 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 31.653645, 0.14489555, -7.5044727)
+
+[node name="grass28" parent="Buildings/Suburbs/Wing2/BackGarder" unique_id=1513876444 instance=ExtResource("21_rwifv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 9.984907, 0.25249934, -9.335011)
 
 [node name="FrontGarden" type="Node3D" parent="Buildings/Suburbs/Wing2" unique_id=883155451]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 32.12951, 0, 11.154038)
@@ -406,12 +1243,21 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.879951, 0, 2.9668221)
 [node name="SM_TS_Garden_Wall_4m9" parent="Buildings/Suburbs/Wing2/FrontGarden" unique_id=1112292330 instance=ExtResource("3_gb53w")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.864767, 0, 3.2277627)
 
-[node name="StaticBody3D2" type="StaticBody3D" parent="Buildings/Suburbs/Wing2/FrontGarden" unique_id=1133848529]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 15.999519, 3.854, 18.883268)
+[node name="StaticBody3D" type="StaticBody3D" parent="Buildings/Suburbs/Wing2/FrontGarden" unique_id=872736746]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.130001, 3.854, 2.6464515)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Buildings/Suburbs/Wing2/FrontGarden/StaticBody3D2" unique_id=1374723044]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.41759777, -3.4958496, 0.96318007)
-shape = SubResource("BoxShape3D_j2gmx")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Buildings/Suburbs/Wing2/FrontGarden/StaticBody3D" unique_id=1037908631]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.27867222, -3.4958496, 0.56733084)
+shape = SubResource("BoxShape3D_dlabj")
+
+[node name="SM_CON_Tree_Scrappy2" parent="Buildings/Suburbs/Wing2/FrontGarden" unique_id=1682599905 instance=ExtResource("23_xq18t")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 3.522646, 0, 2.0582838)
+
+[node name="SM_TS_Bike_Leaning2" parent="Buildings/Suburbs/Wing2/FrontGarden" unique_id=1298127022 instance=ExtResource("20_xq18t")]
+transform = Transform3D(-0.69340175, 0.2815418, 0.6632709, 0, 0.92050487, -0.39073113, -0.7205512, -0.27093363, -0.6382797, 2.203848, 0.03041935, 0.9768934)
+
+[node name="SM_TS_House_Number_062" parent="Buildings/Suburbs/Wing2/FrontGarden" unique_id=923433809 instance=ExtResource("23_wnndm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.23773384, 1.8686748, 0.2556963)
 
 [node name="Windows" type="Node3D" parent="Buildings/Suburbs/Wing2" unique_id=313280647]
 
@@ -462,15 +1308,19 @@ transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 28.1
 [node name="HouseWithRoundWindow16" parent="Buildings/Suburbs/Wing2/Houses" unique_id=957736731 instance=ExtResource("1_dphjl")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 32.121265, 0, 11.048834)
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Buildings/Suburbs/Wing2/Houses" unique_id=1218797140]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.13, 3.854, -16.02313)
+[node name="StaticBody3D" type="StaticBody3D" parent="Buildings/Suburbs/Wing2/Houses" unique_id=2026595619]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.13, 3.854, 26.98)
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Buildings/Suburbs/Wing2/Houses/StaticBody3D" unique_id=1549944880]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.13460732, 0.14289856, 1.680727)
-shape = SubResource("BoxShape3D_umvgx")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Buildings/Suburbs/Wing2/Houses/StaticBody3D" unique_id=72229478]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7391691, -0.14404297, -11.469357)
+shape = SubResource("BoxShape3D_srmg5")
 
-[node name="SM_TS_ForSale_Board2" parent="Buildings/Suburbs/Wing2" unique_id=225052156 instance=ExtResource("9_1yooq")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 29.850069, 0, 7.1769347)
+[node name="RichiesHouse" type="StaticBody3D" parent="Buildings/Suburbs/Wing2/Houses" unique_id=2090823175]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.13, 3.854, 26.98)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Buildings/Suburbs/Wing2/Houses/RichiesHouse" unique_id=1610812071]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.087851, -0.14404297, -13.062637)
+shape = SubResource("BoxShape3D_5o5dd")
 
 [node name="Props" type="Node3D" parent="." unique_id=1800781973]
 
@@ -522,6 +1372,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.171, 0, 0.05045414)
 
 [node name="roadLine3" parent="Roads/Suburbs" unique_id=2026964915 instance=ExtResource("11_srmg5")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.18047, 0, 0.0021572113)
+
+[node name="roadLine3" parent="Roads/Suburbs/roadLine3" unique_id=145287151 instance=ExtResource("11_srmg5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.977928, 0, 0.0021572113)
 
 [node name="roadNoPavement13" parent="Roads/Suburbs" unique_id=1569469157 instance=ExtResource("10_dlabj")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.170544, 0, 0.0501709)
@@ -718,6 +1571,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 46.134644, 0, 0.05045414)
 [node name="roadLine16" parent="Roads/Suburbs" unique_id=2027641213 instance=ExtResource("11_srmg5")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40.144115, 0, 0.0021572113)
 
+[node name="roadLine17" parent="Roads/Suburbs" unique_id=410412160 instance=ExtResource("11_srmg5")]
+transform = Transform3D(-4.3711392e-08, 0, 1.0000001, 0, 1, 0, -1.0000001, 0, -4.3711392e-08, 39.90743, 0, -15.805556)
+
 [node name="SM_STR_Pavement_2m2" parent="Roads/Suburbs" unique_id=422584768 instance=ExtResource("12_umvgx")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.17498529, 0, -3.947457)
 
@@ -813,6 +1669,33 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.111914, 0, -3.947457)
 
 [node name="SM_STR_Pavement_2m33" parent="Roads/Suburbs" unique_id=918480809 instance=ExtResource("12_umvgx")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.111914, 0, 6.04007)
+
+[node name="roadNoPavement66" parent="Roads/Suburbs" unique_id=570010469 instance=ExtResource("10_dlabj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.177622, 0, 0.0501709)
+
+[node name="roadNoPavement67" parent="Roads/Suburbs" unique_id=300503323 instance=ExtResource("10_dlabj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.177622, 0, 0.0501709)
+
+[node name="SM_STR_Pavement_2m34" parent="Roads/Suburbs" unique_id=1113286426 instance=ExtResource("12_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8179364, 0, -3.947457)
+
+[node name="SM_STR_Pavement_2m35" parent="Roads/Suburbs" unique_id=1291524835 instance=ExtResource("12_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8179364, 0, 6.04007)
+
+[node name="roadNoPavement68" parent="Roads/Suburbs" unique_id=1412937243 instance=ExtResource("10_dlabj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.195486, 0, 0.0501709)
+
+[node name="roadNoPavement69" parent="Roads/Suburbs" unique_id=1237160971 instance=ExtResource("10_dlabj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.195486, 0, 0.0501709)
+
+[node name="SM_STR_Pavement_2m36" parent="Roads/Suburbs" unique_id=1519081678 instance=ExtResource("12_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8000722, 0, -3.947457)
+
+[node name="SM_STR_Pavement_2m37" parent="Roads/Suburbs" unique_id=1008928259 instance=ExtResource("12_umvgx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8000722, 0, 6.04007)
+
+[node name="SuburbsTurnToTown" parent="Roads" unique_id=855980223 instance=ExtResource("27_ckok1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 46.12646, 0, 0.04709673)
 
 [node name="Vehicles" type="Node3D" parent="." unique_id=1088157323]
 
