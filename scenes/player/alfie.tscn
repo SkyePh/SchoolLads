@@ -3,15 +3,16 @@
 [ext_resource type="PackedScene" uid="uid://7uhuisnwq7l0" path="res://assets/models/characters/base/protagonists/alfie/alfie.glb" id="1_jkdl1"]
 [ext_resource type="Script" uid="uid://dp1okmpnhnlhw" path="res://scripts/player/player.gd" id="1_sst0p"]
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_sst0p"]
-size = Vector3(0.26763916, 1.7272949, 0.3508911)
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_iuonh"]
+radius = 0.36767578
+height = 1.8192749
 
 [node name="Alfie" type="CharacterBody3D" unique_id=1304707756]
 script = ExtResource("1_sst0p")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2008206118]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.053619385, 0.85950136, -0.0014953613)
-shape = SubResource("BoxShape3D_sst0p")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.053619385, 0.85568666, -0.0014953613)
+shape = SubResource("CapsuleShape3D_iuonh")
 
 [node name="Model" type="Node3D" parent="." unique_id=1082638642]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.0011467934)

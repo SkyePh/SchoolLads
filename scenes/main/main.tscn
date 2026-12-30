@@ -6,22 +6,23 @@
 [sub_resource type="PlaneMesh" id="PlaneMesh_mxkvs"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_k2fmo"]
-size = Vector3(20, 0.2, 20)
+size = Vector3(35.15, 0.1, 29.568)
 
 [node name="Main" type="Node3D" unique_id=1989292135]
 
 [node name="Alfie" parent="." unique_id=1304707756 instance=ExtResource("1_hyk8p")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23.511349, 0.52131534, -0.5895114)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23.892708, 0.52131534, -0.5895114)
 
 [node name="Ground" type="StaticBody3D" parent="." unique_id=801483669]
 transform = Transform3D(6.32, 0, 0, 0, 6.32, 0, 0, 0, 6.32, 17.834694, -0.1, 0)
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Ground" unique_id=33927102]
-transform = Transform3D(3.4257584, 0, 0, 0, 0.99999976, 0, 0, 0, 3.929591, -0.30338502, 0, 0)
+transform = Transform3D(19.409739, 0, 0, 0, 0.99999917, 0, 0, 0, 15.086063, 7.305667, 0, -4.528699)
 visible = false
 mesh = SubResource("PlaneMesh_mxkvs")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Ground" unique_id=275316659]
+transform = Transform3D(0.999952, 0, 0, 0, 0.999952, 0, 0, 0, 0.999952, 7.5747967, -0.07977889, -6.424245)
 shape = SubResource("BoxShape3D_k2fmo")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1517119647]
